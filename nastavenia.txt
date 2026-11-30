@@ -1,0 +1,5 @@
+width=30
+height=15
+base_inkrement=100
+offset=1,4
+obtiaznost=200,150,100,50,25
